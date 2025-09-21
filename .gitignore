@@ -1,0 +1,46 @@
+# Archivos de entorno virtual
+inventario_env/
+
+# Base de datos y backups
+*.db
+backups/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración local
+.env
+.venv
+env/
+venv/
+
+# Archivos de IDE
+.idea/
+.vscode/
+*.swp
+*.swo
